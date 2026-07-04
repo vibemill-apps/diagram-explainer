@@ -48,3 +48,4 @@ if __name__ == "__main__":
             "Show me a 3D visualization of an SN2 reaction mechanism.",
         ],
     ).launch()
+# good enough
